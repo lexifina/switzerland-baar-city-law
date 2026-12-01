@@ -1,4 +1,4 @@
-# Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates
+# Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderats
 (Delegationsverordnung)
 Vom 04.05.2023
 Der Gemeinderat,
