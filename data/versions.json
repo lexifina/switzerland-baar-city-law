@@ -9,6 +9,9 @@
    "versions": [
     {
      "from": "2022-11-27",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 26,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.1-1",
      "sha256": "2199e41ccc3dc40ba1b3e14aedf52f303841fc819afc05816fd1518cbe971d80"
@@ -23,6 +26,9 @@
    "versions": [
     {
      "from": "2012-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 11,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.2-1",
      "sha256": "46c05a0f1b9fd0bdd187cab997e905c26cb8728ddaf675f6e56b0a5576e57088"
@@ -32,20 +38,35 @@
   {
    "slug": "1-6-1-delegationsverordnung",
    "short": "Delegationsverordnung",
-   "title": "Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates",
+   "title": "Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderats",
    "url": "https://baar.tlex.ch/app/de/texts_of_law/1.6-1",
    "versions": [
     {
      "from": "2023-05-01",
+     "to": "2026-06-14",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 47,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1/versions/410",
      "sha256": "241d293fe8ed5e91c2bb9237ba1b30d6ca8d442c059fdda5dcb6ce2d47ea1127"
     },
     {
      "from": "2026-06-15",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 52,
+     "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1/versions/461",
+     "sha256": "d9f6e657de2b69df05b3bc2fcd61826fdbc2557eaaa49dccc7557b804febafb2"
+    },
+    {
+     "from": "2026-12-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 53,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1",
-     "sha256": "11e4f2b3c84d8e5693a0186ab1188421573d3b0b8e6140267a8562a9aed9f8ac"
+     "sha256": "cf0b7bcf41ed4ebb82bc8e259916cc282f2793686f038c35162c708b123e88ed"
     }
    ]
   },
@@ -57,15 +78,30 @@
    "versions": [
     {
      "from": "2023-05-01",
+     "to": "2026-06-14",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 9,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1.1/versions/437",
      "sha256": "6cd221e840db334affa0dc27a0d5e742f930166ad2ee44bb3b726a6921ed159b"
     },
     {
      "from": "2026-06-15",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1.1/versions/462",
+     "sha256": "ef7cf9b61f0b844e21e248f3c8c93f7119d2e87266d0941e0037fc9d2b7b8d4c"
+    },
+    {
+     "from": "2026-12-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 9,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-1.1",
-     "sha256": "77c55e74eadda9191bfb7918d5437216cf1088a476992b31ee1b2381a2bd4c3a"
+     "sha256": "c0d1fcfcdf22f4f8151c25164060576db43d0b2a13cb713f9448dbc9b5bbb681"
     }
    ]
   },
@@ -77,6 +113,9 @@
    "versions": [
     {
      "from": "2023-01-01",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
      "units": 8,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-2",
      "sha256": "e6855694be70d94ca8e3528efac47d1d830a03b88c1d2559895dc8d88f9872f9"
@@ -91,6 +130,9 @@
    "versions": [
     {
      "from": "2023-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 16,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.6-2.1",
      "sha256": "409a3bd773c1e717a0e62e47ee9c0ee7d6e0eb7a69ff0d26597bf2c8caee9f58"
@@ -105,6 +147,9 @@
    "versions": [
     {
      "from": "2024-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 5,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.7-1",
      "sha256": "c62702e0617a2453c124c5e9e0c2830a954dbaf14920667e6886c95f5a5a94d1"
@@ -119,12 +164,18 @@
    "versions": [
     {
      "from": "2024-01-01",
+     "to": "2026-06-30",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 14,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.7-1.1/versions/468",
      "sha256": "d278fc3f104798f97b3d9b7c6c99a95cf59a4407a43a307cbf245a518e419f0c"
     },
     {
      "from": "2026-07-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 15,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/1.7-1.1",
      "sha256": "4037e62ca3719708ff432f4bc9bacc793ab995992b2aeafce95befb8c1a3a7a8"
@@ -139,6 +190,9 @@
    "versions": [
     {
      "from": "2019-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 12,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/2.1-1",
      "sha256": "ba90bccc1437f7f64238ffa3da28aef94e6d01a3343d623f6bec93b82af9b086"
@@ -153,6 +207,9 @@
    "versions": [
     {
      "from": "2016-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 7,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.1-1",
      "sha256": "74097a880f5dce7cbe320264f5417b7f2cd181a655f72663e53e847f31786a46"
@@ -167,12 +224,18 @@
    "versions": [
     {
      "from": "2022-01-01",
+     "to": "2026-07-31",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 13,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.1-2/versions/498",
      "sha256": "74f59d4d69922b73f25546e65dcc7ec15798cb89927a920d62adc9fb216746b1"
     },
     {
      "from": "2026-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 13,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.1-2",
      "sha256": "f881754646eae822295914d798fd6b3b6a72660467e4ef107312aff2e768bfa5"
@@ -187,12 +250,18 @@
    "versions": [
     {
      "from": "2022-01-01",
+     "to": "2026-07-31",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 9,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.1-2.1/versions/500",
      "sha256": "42e034e8c51e0c3310429a76280aa7cf800aee027afad5e14cee0f26cd7070c9"
     },
     {
      "from": "2026-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 10,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.1-2.1",
      "sha256": "47491932b98513259812a25f6247a6b787fac72642efecfaadbf94d45139c8b8"
@@ -207,12 +276,18 @@
    "versions": [
     {
      "from": "2020-01-01",
+     "to": "2026-07-31",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 37,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.2-1/versions/339",
      "sha256": "01b87940f5a484967e23ab21d9246368b6fe6a8975d2ea4238233dec3b624567"
     },
     {
      "from": "2026-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 59,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.2-1",
      "sha256": "8379b4413d38e2089f5ae3f8829b6158ec2e20d6edebf7794ef8ed1e7bb02506"
@@ -227,6 +302,9 @@
    "versions": [
     {
      "from": "2022-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 10,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.2-2",
      "sha256": "a87cde5e01285ccad33cfbaaf2a261be25e39411fd45cdfc8dd506faeec12394"
@@ -241,6 +319,9 @@
    "versions": [
     {
      "from": "2022-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 5,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.2-2.1",
      "sha256": "bc4b35df83b9f2edbd97f32f8d2fbccdd4ee09f692cbfea4c1efaeb9e89dc599"
@@ -255,6 +336,9 @@
    "versions": [
     {
      "from": "2026-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 9,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.2-3",
      "sha256": "3614ce73a8b474c1cf16100c9dd31b5d87d0ee1c05e6e4e942e5720e81507837"
@@ -269,6 +353,9 @@
    "versions": [
     {
      "from": "2012-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 13,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.3-1",
      "sha256": "a84664a036dedbf6ef823724a986c26f035672167d2fc30646bf2f2c9be0413d"
@@ -283,6 +370,9 @@
    "versions": [
     {
      "from": "2012-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 11,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.3-1.1",
      "sha256": "d234e0ddc31a065a81ad625bd6104c1682ce0e2a5519ecac93c66540d58e1ac9"
@@ -297,12 +387,18 @@
    "versions": [
     {
      "from": "2022-02-01",
+     "to": "2026-07-31",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 6,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.3-1.2/versions/539",
      "sha256": "0ad4381a687d2939bb34f355388e1497523b3a27377209da863866168182aa6e"
     },
     {
      "from": "2026-08-01",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
      "units": 6,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.3-1.2",
      "sha256": "940e5ab630e0373ca6b34bff416b414471103b4d172aa8d934cdf2ee0d47337e"
@@ -317,6 +413,9 @@
    "versions": [
     {
      "from": "2007-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 10,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.7-1",
      "sha256": "6b73be4041bbad72e189c575bfdb090a24d494be6c532ac29a0d81f710446580"
@@ -331,6 +430,9 @@
    "versions": [
     {
      "from": "2007-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 8,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.8-1",
      "sha256": "07ac6b8edc263eed49745c7e470dc96d6455b95d5907eba4a1b489febb4e09c4"
@@ -345,6 +447,9 @@
    "versions": [
     {
      "from": "2025-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 12,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/4.8-1.1",
      "sha256": "ba094e67a1cbc9b5de0502de320675c111dbed49d782690643183a7e1c70b81f"
@@ -359,6 +464,9 @@
    "versions": [
     {
      "from": "2021-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 13,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/5.5-1",
      "sha256": "48946093fb2254534711d65ca1cb08965fc1de52987e92e01c08864db4509fbc"
@@ -373,6 +481,9 @@
    "versions": [
     {
      "from": "2021-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 2,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.4-1",
      "sha256": "6261ae93d90ef591fe27053d6c9d19797378d3bed33f04980bc84932d682cb6c"
@@ -387,6 +498,9 @@
    "versions": [
     {
      "from": "2026-04-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 4,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.4-2",
      "sha256": "1119a04e560fe421af826d0b7d439a27b222f6be12abb3cdf20e2408050989ae"
@@ -401,6 +515,9 @@
    "versions": [
     {
      "from": "2025-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 35,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.6-1",
      "sha256": "810660925e023dfa8a77cca3cb5d455f4f10b201aba25249c356c88aa181adc2"
@@ -415,6 +532,9 @@
    "versions": [
     {
      "from": "2026-02-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 8,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.6-1.1",
      "sha256": "244ff1793ea0e61380d09cd7b10e9a88ed259b8c58ab62957a39bc0e5b049f0a"
@@ -429,6 +549,9 @@
    "versions": [
     {
      "from": "2026-10-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 7,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.6-1.2",
      "sha256": "85fbd736a7762d722790a48a039e7979bbe785e24070fea8048a56e7acab613b"
@@ -443,6 +566,9 @@
    "versions": [
     {
      "from": "2025-12-19",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 33,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/6.6-2",
      "sha256": "57c2e5485914e3b5e369d58d3e55429ba806ffe0646d07368357507eb8bdf6d9"
@@ -457,6 +583,9 @@
    "versions": [
     {
      "from": "2025-03-27",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
      "units": 63,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.1-1",
      "sha256": "67333443b23858260a500d3eb9ed86af628fe575dedfa4ae61633fd9ba8ec6ba"
@@ -471,6 +600,9 @@
    "versions": [
     {
      "from": "2021-12-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 24,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.1-2",
      "sha256": "a177771fd6de28f7abdc2bc9e7e03c40c55238640a9bda79b0edfca1e62880c2"
@@ -485,6 +617,9 @@
    "versions": [
     {
      "from": "2003-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 26,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.4.3-1",
      "sha256": "0039bae81821e8fe41ce683afb4aaadbcbe140b201507ff51ac6dce9cb8333d3"
@@ -499,6 +634,9 @@
    "versions": [
     {
      "from": "2008-02-28",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
      "units": 37,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.6-1",
      "sha256": "8c4f4f27d15477619cc67d75095f6122618d5d3f2fc2a5d37bd2be8fba02ba74"
@@ -513,6 +651,9 @@
    "versions": [
     {
      "from": "2022-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 13,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.6-2",
      "sha256": "d9585b0cfb2f6b95fd31cabbdd338c169023e952f909115804748d33a8f1856c"
@@ -527,6 +668,9 @@
    "versions": [
     {
      "from": "2025-12-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 8,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/7.7-1",
      "sha256": "11c6303ebac02d310e16d767d5c2881f625d107a7a6278892bf69e77d476485f"
@@ -541,6 +685,9 @@
    "versions": [
     {
      "from": "2000-10-19",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 27,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/8.2-1",
      "sha256": "1cf312a53c72edc7eebf60cf2c759fa86fdb78d06eb0394b34faa0aa5eed29d4"
@@ -555,12 +702,18 @@
    "versions": [
     {
      "from": "2023-08-01",
+     "to": "2026-07-07",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 7,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/8.2-1.1/versions/314",
      "sha256": "5076fa6b11f4bda8a6aa8607ffdf14a70013aaf9a7717fa4695d0b61ba880775"
     },
     {
      "from": "2026-07-08",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 19,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/8.2-1.1",
      "sha256": "05718a8634b5890d9d4ef1833b816b8f95ec6b1a87cccdea475368545a86f2ce"
@@ -575,6 +728,9 @@
    "versions": [
     {
      "from": "1980-08-12",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 26,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/8.3-1",
      "sha256": "43b20a6db4f20841111e89919a1cc095df28c49cb00c8fd028a4d0c2615755c3"
@@ -589,12 +745,18 @@
    "versions": [
     {
      "from": "2015-01-01",
+     "to": "2026-12-31",
+     "status": "in force",
+     "text_as_of": null,
      "units": 10,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/9.4-1",
      "sha256": "b0d6fc17b1b8c60559c15458da32e07fa9e3e1ba63e45af96b05397392aa6b0b"
     },
     {
      "from": "2027-01-01",
+     "to": null,
+     "status": "not yet in force",
+     "text_as_of": null,
      "units": 10,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/9.4-1/versions/534",
      "sha256": "2b99ef2c74f85528a657ab440ee7a94f5e1dddb768be2a7f4951d3d2baefcd99"
@@ -609,12 +771,18 @@
    "versions": [
     {
      "from": "1996-07-24",
+     "to": "2026-08-31",
+     "status": "replaced",
+     "text_as_of": null,
      "units": 2,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/9.5-1/versions/292",
      "sha256": "d7be63aab427d88437e6c3169b682a969142873460ad887296e7764d2f5df12f"
     },
     {
      "from": "2026-09-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
      "units": 3,
      "source_url": "https://baar.tlex.ch/api/de/texts_of_law/9.5-1",
      "sha256": "f34b4d6eacdce366d7bc2cf73ca42cbab123c0b287232fe0198ec416d5db1ded"

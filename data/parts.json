@@ -54,6 +54,13 @@
     "9-5-1"
    ],
    "sha256": "8dd321bba6c66ca3817d5e37b8ed7685100e459ff78a40da191ec733c72568b1"
+  },
+  "95-watch-20261201-001.json": {
+   "acts": [
+    "1-6-1-1-subdelegationsverordnung",
+    "1-6-1-delegationsverordnung"
+   ],
+   "sha256": "3604c23f5a9c4c3dfbf38712ea8fb1723500e0641050084a7d93544538c788eb"
   }
  },
  "schema": 1

@@ -1,6 +1,6 @@
-# Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates
+# Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderats
 
-Delegationsverordnung · 2 versions, from 2023-05-01 (latest in force: 2026-06-15) · <https://baar.tlex.ch/app/de/texts_of_law/1.6-1>
+Delegationsverordnung · 3 versions, from 2023-05-01 (latest in force: 2026-12-01) · <https://baar.tlex.ch/app/de/texts_of_law/1.6-1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -17,13 +17,14 @@ Delegationsverordnung · 2 versions, from 2023-05-01 (latest in force: 2026-06-1
 | Art. 9 | [art-009.md](art-009.md) | 0 |  |
 | Art. 10 | [art-010.md](art-010.md) | 0 |  |
 | Art. 11 | [art-011.md](art-011.md) | 1 | 2026-06-15 |
-| Art. 12 | [art-012.md](art-012.md) | 1 | 2026-06-15 |
-| Art. 12.1 | [art-012-001.md](art-012-001.md) | 1 | 2026-06-15 |
+| Art. 12 | [art-012.md](art-012.md) | 2 | 2026-12-01 |
+| Art. 12.01 | [art-012-001.md](art-012-001.md) | 2 | 2026-12-01 |
+| Art. 12.1 | [art-012-001-2.md](art-012-001-2.md) | 1 | 2026-12-01 |
 | Art. 13 | [art-013.md](art-013.md) | 1 | 2026-06-15 |
 | Art. 14 | [art-014.md](art-014.md) | 0 |  |
 | Art. 15 | [art-015.md](art-015.md) | 0 |  |
 | Art. 16 | [art-016.md](art-016.md) | 0 |  |
-| Art. 17 | [art-017.md](art-017.md) | 0 |  |
+| Art. 17 | [art-017.md](art-017.md) | 1 | 2026-12-01 |
 | Art. 18 | [art-018.md](art-018.md) | 0 |  |
 | Art. 19 | [art-019.md](art-019.md) | 0 |  |
 | Art. 20 | [art-020.md](art-020.md) | 0 |  |
@@ -46,8 +47,8 @@ Delegationsverordnung · 2 versions, from 2023-05-01 (latest in force: 2026-06-1
 | Art. 36 | [art-036.md](art-036.md) | 1 | 2026-06-15 |
 | Art. 37 | [art-037.md](art-037.md) | 0 |  |
 | Art. 38 | [art-038.md](art-038.md) | 0 |  |
-| Art. 39 | [art-039.md](art-039.md) | 1 | 2026-06-15 |
-| Art. 40 | [art-040.md](art-040.md) | 1 | 2026-06-15 |
+| Art. 39 | [art-039.md](art-039.md) | 2 | 2026-12-01 |
+| Art. 40 | [art-040.md](art-040.md) | 2 | 2026-12-01 |
 | Art. 41 | [art-041.md](art-041.md) | 0 |  |
 | Art. 42 | [art-042.md](art-042.md) | 0 |  |
 | Art. 42.1 | [art-042-001.md](art-042-001.md) | 1 | 2026-06-15 |
@@ -55,4 +56,4 @@ Delegationsverordnung · 2 versions, from 2023-05-01 (latest in force: 2026-06-1
 | Art. 44 | [art-044.md](art-044.md) | 0 |  |
 | Art. 45 | [art-045.md](art-045.md) | 1 | 2026-06-15 |
 | Art. 31–32 | [art-3132.md](art-3132.md) | 1 | 2026-06-15 |
-| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2026-06-15 |
+| Titel und Ingress | [ingress.md](ingress.md) | 2 | 2026-12-01 |
