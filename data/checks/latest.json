@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:03:26Z",
+ "generated": "2026-12-01T07:00:59Z",
  "latest": {
   "lexwork-baar-city|switzerland/zug/baar/acts": {
    "attempt": 1,
@@ -14,27 +14,34 @@
    },
    "census": {
     "checked": 6,
-    "current": 40,
+    "current": 38,
     "gone": 0,
     "held": 40,
     "not_at_source": 60,
     "out_of_scope": 60,
-    "pending": 0,
+    "pending": 2,
     "repo": 40,
     "source_in_scope": 40
    },
-   "check_id": "ch-lexwork-baar-city-20261130T065818Z",
-   "commits": null,
+   "check_id": "ch-lexwork-baar-city-20261201T065612Z",
+   "commits": {
+    "count": 3,
+    "from": "35e1a5d5bebe1d154dfe33f6be7920d5b7bdf8f8",
+    "to": "ba5b7d8c9a3566033c9c868dfd091e6bdc134661"
+   },
    "corpus": "switzerland/zug/baar/acts",
    "error": null,
-   "finished": "2026-11-30T06:58:38Z",
+   "finished": "2026-12-01T06:56:49Z",
    "flags": [],
    "gap": 61,
    "note": "baar.tlex.ch: index of 160 acts (160 in force); held 40; 0 in force and in scope not held yet, 60 out of scope (land-use plans, concessions, directives, forms: as the builder), 60 published only as PDF; 6 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "1.6-1",
+     "1.6-1.1"
+    ],
     "removed": []
    },
    "requests": 17,
@@ -42,21 +49,35 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "1.6-1",
+     "1.6-1.1"
+    ],
     "removed": []
    },
    "snapshot": "160 entries, 160 in force (baar.tlex.ch)",
    "source": "lexwork-baar-city",
-   "started": "2026-11-30T06:58:18Z",
+   "started": "2026-12-01T06:56:12Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 2,
+     "corrections": null,
+     "extended_acts": [
+      "1-6-1-1-subdelegationsverordnung",
+      "1-6-1-delegationsverordnung"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [],
+    "parts": [
+     "95-watch-20261201-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 2,
     "unreadable": 0
    },
    "verify": {
@@ -68,7 +89,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 6,
-    "versions_checked": 8,
+    "versions_checked": 11,
     "versions_differ": 0
    }
   }

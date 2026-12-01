@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Baar: systematic collection (baar.tlex.ch) · `switzerland/zug/baar/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-30 06:58 UTC**.
-- Acts held here: 40; current at the source: 40; changed at the source since the version held here: 0; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-01 06:56 UTC**.
+- Acts held here: 40; current at the source: 38; changed at the source since the version held here: 2; no longer at the source: 0.
 - Compared with the source in this read: 6 of the 40 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 61 (held here, no longer at the source: 60, in force later: 1); with no reason: 0.
 
