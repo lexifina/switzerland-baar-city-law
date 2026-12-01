@@ -1,6 +1,6 @@
 # How this repository was made (Baar (city))
 
-This file is written by the build on 2026-11-02, the day the source data was retrieved.
+This file is written by the build on 2026-12-01, the day the source data was retrieved.
 
 ## Sources
 
@@ -16,8 +16,8 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | --- | --- | ---: | --- |
 | `1-1-1` | Gemeindeordnung | 1 | 2022-11-27 to 2022-11-27 |
 | `1-2-1` | Verordnung für die Archivbenutzung | 1 | 2012-01-01 to 2012-01-01 |
-| `1-6-1-delegationsverordnung` | Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates | 2 | 2023-05-01 to 2026-06-15 |
-| `1-6-1-1-subdelegationsverordnung` | Verordnung über die Subdelegation von Entscheidungsbefugnissen der einzelnen Mitglieder des Gemeinderats (Abteilungsvorstand) an die ihnen unterstellte Abteilung | 2 | 2023-05-01 to 2026-06-15 |
+| `1-6-1-delegationsverordnung` | Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderats | 3 | 2023-05-01 to 2026-12-01 |
+| `1-6-1-1-subdelegationsverordnung` | Verordnung über die Subdelegation von Entscheidungsbefugnissen der einzelnen Mitglieder des Gemeinderats (Abteilungsvorstand) an die ihnen unterstellte Abteilung | 3 | 2023-05-01 to 2026-12-01 |
 | `1-6-2-entschadigungsreglement` | Reglement über die Entschädigung von Behördenmitgliedern | 1 | 2023-01-01 to 2023-01-01 |
 | `1-6-2-1` | Verordnung zum Entschädigungsreglement | 1 | 2023-01-01 to 2023-01-01 |
 | `1-7-1-personalreglement` | Reglement über das Arbeitsverhältnis des Gemeindepersonals | 1 | 2024-01-01 to 2024-01-01 |
@@ -55,19 +55,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `9-4-1` | Verordnung über die Beherbergungsabgabe | 2 | 2015-01-01 to 2027-01-01 |
 | `9-5-1` | Verordnung über die Freinächte und den Musikbetrieb | 2 | 1996-07-24 to 2026-09-01 |
 
-The build made 50 commits:
+The build made 52 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 40 | first version of an act |
-| 10 | one law on its in-force day |
+| 4 | baseline texts where the record starts |
+| 48 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 0 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 1 commits on the branch `zukunft`: laws not yet in force on 2026-11-02.
+- 1 commits on the branch `zukunft`: laws not yet in force on 2026-12-01.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 50 laws in the record.
-- 94 tags.
+- 52 laws in the record.
+- 98 tags.
 
 ## Dates
 
@@ -79,13 +81,13 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `40a06710adbf6a7316de72405473f89d4a0a4a716b5475b95da6cb1c2bdba3aa` (551490 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `6ab411de0c9812b6f20cd80432c1b975c8b4250819fd2422ce10b29a24499326` (624435 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-50 versions of 40 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -99,7 +101,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
