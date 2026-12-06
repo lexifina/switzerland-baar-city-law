@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Baar only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 06:17 UTC, Baar: systematic collection (baar.tlex.ch): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 60 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 06:27 UTC, Baar: systematic collection (baar.tlex.ch): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 60 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Baar: systematic collection (baar.tlex.ch)](https://baar.tlex.ch/) | `<act>/` | daily | 2026-12-05 06:17 UTC | no change | watched |
+| [Baar: systematic collection (baar.tlex.ch)](https://baar.tlex.ch/) | `<act>/` | daily | 2026-12-06 06:27 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:27](checks/2026-12.md#ch-lexwork-baar-city-20261206t062717z) | lexwork-baar-city | 14 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-12-05 06:17](checks/2026-12.md#ch-lexwork-baar-city-20261205t061735z) | lexwork-baar-city | 14 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-12-04 06:23](checks/2026-12.md#ch-lexwork-baar-city-20261204t062322z) | lexwork-baar-city | 14 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-12-03 06:19](checks/2026-12.md#ch-lexwork-baar-city-20261203t061929z) | lexwork-baar-city | 14 | 0 | 0 | 0 | 60 (0) | no change | — |
