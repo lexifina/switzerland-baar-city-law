@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:22:18Z",
+ "generated": "2026-12-10T00:53:31Z",
  "latest": {
   "lexwork-baar-city|switzerland/zug/baar/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 40,
     "source_in_scope": 40
    },
-   "check_id": "ch-lexwork-baar-city-20261209T161802Z",
+   "check_id": "ch-lexwork-baar-city-20261210T004916Z",
    "commits": null,
    "corpus": "switzerland/zug/baar/acts",
    "error": null,
-   "finished": "2026-12-09T16:18:20Z",
+   "finished": "2026-12-10T00:49:33Z",
    "flags": [],
-   "gap": 61,
+   "gap": 60,
    "note": "baar.tlex.ch: index of 160 acts (160 in force); held 40; 0 in force and in scope not held yet, 60 out of scope (land-use plans, concessions, directives, forms: as the builder), 60 published only as PDF; 6 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +37,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 14,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "160 entries, 160 in force (baar.tlex.ch)",
    "source": "lexwork-baar-city",
-   "started": "2026-12-09T16:18:02Z",
+   "started": "2026-12-10T00:49:16Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 6,
-    "versions_checked": 9,
+    "versions_checked": 7,
     "versions_differ": 0
    }
   }
