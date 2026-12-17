@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Baar: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-16 15:07 UTC, Baar: Systematische Sammlung (baar.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-17 15:07 UTC, Baar: Systematische Sammlung (baar.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 15:07](checks/2026-12.md#ch-lexwork-baar-city-20261217t150735z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 14:08](checks/2026-12.md#ch-lexwork-baar-city-20261217t140814z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 13:07](checks/2026-12.md#ch-lexwork-baar-city-20261217t130733z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 12:07](checks/2026-12.md#ch-lexwork-baar-city-20261217t120717z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 11:07](checks/2026-12.md#ch-lexwork-baar-city-20261217t110727z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 10:08](checks/2026-12.md#ch-lexwork-baar-city-20261217t100850z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 09:21](checks/2026-12.md#ch-lexwork-baar-city-20261217t092155z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-17 05:29](checks/2026-12.md#ch-lexwork-baar-city-20261217t052939z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-16 15:07](checks/2026-12.md#ch-lexwork-baar-city-20261216t150714z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-16 14:07](checks/2026-12.md#ch-lexwork-baar-city-20261216t140725z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-16 13:07](checks/2026-12.md#ch-lexwork-baar-city-20261216t130712z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
