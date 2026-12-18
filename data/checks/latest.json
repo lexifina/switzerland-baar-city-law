@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:08:25Z",
+ "generated": "2026-12-18T23:40:39Z",
  "latest": {
   "lexwork-baar-city|switzerland/zug/baar/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-baar-city-20261217T150735Z",
+   "check_id": "ch-lexwork-baar-city-20261218T233956Z",
    "commits": null,
    "corpus": "switzerland/zug/baar/acts",
    "error": "RuntimeError: switzerland-baar-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:07:36Z",
+   "finished": "2026-12-18T23:39:58Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-baar-city",
-   "started": "2026-12-17T15:07:35Z",
+   "started": "2026-12-18T23:39:56Z",
    "unexplained": 0,
    "verify": null
   }
