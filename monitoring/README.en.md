@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Baar only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:51 UTC, Baar: systematic collection (baar.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:07 UTC, Baar: systematic collection (baar.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t150717z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t140724z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t130715z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t120723z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t110713z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:07](checks/2026-12.md#ch-lexwork-baar-city-20261221t100711z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:10](checks/2026-12.md#ch-lexwork-baar-city-20261221t091009z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:10](checks/2026-12.md#ch-lexwork-baar-city-20261221t081024z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:20](checks/2026-12.md#ch-lexwork-baar-city-20261221t052031z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:51](checks/2026-12.md#ch-lexwork-baar-city-20261220t165131z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:19](checks/2026-12.md#ch-lexwork-baar-city-20261220t121937z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:07](checks/2026-12.md#ch-lexwork-baar-city-20261220t090719z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
