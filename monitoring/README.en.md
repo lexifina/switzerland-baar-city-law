@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Baar only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Baar: systematic collection (baar.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:25 UTC, Baar: systematic collection (baar.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-baar-city-20261226t212525z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-baar-city-20261223t081010z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-baar-city-20261223t052045z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-baar-city-20261222t150751z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-baar-city-20261222t141025z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-baar-city-20261222t131004z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -124,9 +127,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-28 07:09](checks/2026-11.md#ch-lexwork-baar-city-20261128t070957z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-11-28 06:40](checks/2026-11.md#ch-lexwork-baar-city-20261128t064039z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-11-27 07:05](checks/2026-11.md#ch-lexwork-baar-city-20261127t070548z) | lexwork-baar-city | 15 | 0 | 0 | 0 | 60 (0) | no change | — |
-| [2026-11-26 07:11](checks/2026-11.md#ch-lexwork-baar-city-20261126t071135z) | lexwork-baar-city | 15 | 0 | 0 | 0 | 60 (0) | no change | — |
-| [2026-11-25 08:19](checks/2026-11.md#ch-lexwork-baar-city-20261125t081937z) | lexwork-baar-city | 18 | 0 | 0 | 0 | 60 (0) | no change | — |
-| [2026-11-24 12:42](checks/2026-11.md#ch-lexwork-baar-city-20261124t124255z) | lexwork-baar-city | 74 | 60 | 0 | 0 | 60 (0) | changes found | — |
 
 ## Check it yourself
 

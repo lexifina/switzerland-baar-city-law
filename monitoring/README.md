@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Baar: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Baar: Systematische Sammlung (baar.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Baar: Systematische Sammlung (baar.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-baar-city-20261226t212525z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-baar-city-20261223t081010z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-baar-city-20261223t052045z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-baar-city-20261222t150751z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-baar-city-20261222t141025z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-baar-city-20261222t131004z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -124,9 +127,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:09](checks/2026-11.md#ch-lexwork-baar-city-20261128t070957z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:40](checks/2026-11.md#ch-lexwork-baar-city-20261128t064039z) | lexwork-baar-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 07:05](checks/2026-11.md#ch-lexwork-baar-city-20261127t070548z) | lexwork-baar-city | 15 | 0 | 0 | 0 | 60 (0) | keine Änderung | — |
-| [2026-11-26 07:11](checks/2026-11.md#ch-lexwork-baar-city-20261126t071135z) | lexwork-baar-city | 15 | 0 | 0 | 0 | 60 (0) | keine Änderung | — |
-| [2026-11-25 08:19](checks/2026-11.md#ch-lexwork-baar-city-20261125t081937z) | lexwork-baar-city | 18 | 0 | 0 | 0 | 60 (0) | keine Änderung | — |
-| [2026-11-24 12:42](checks/2026-11.md#ch-lexwork-baar-city-20261124t124255z) | lexwork-baar-city | 74 | 60 | 0 | 0 | 60 (0) | Änderungen gefunden | — |
 
 ## Selbst prüfen
 
