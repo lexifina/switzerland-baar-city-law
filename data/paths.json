@@ -1,0 +1,62 @@
+{
+"layout": "<part of the systematic collection>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"1-1-1": "1/1-1-1",
+"1-2-1": "1/1-2-1",
+"1-6-1-1-subdelegationsverordnung": "1/1-6-1-1-subdelegationsverordnung",
+"1-6-1-delegationsverordnung": "1/1-6-1-delegationsverordnung",
+"1-6-2-1": "1/1-6-2-1",
+"1-6-2-entschadigungsreglement": "1/1-6-2-entschadigungsreglement",
+"1-7-1-1-personalverordnung": "1/1-7-1-1-personalverordnung",
+"1-7-1-personalreglement": "1/1-7-1-personalreglement",
+"2-1-1": "2/2-1-1",
+"4-1-1": "4/4-1-1",
+"4-1-2": "4/4-1-2",
+"4-1-2-1": "4/4-1-2-1",
+"4-2-1-sdao": "4/4-2-1-sdao",
+"4-2-2": "4/4-2-2",
+"4-2-2-1": "4/4-2-2-1",
+"4-2-3-seb-verordnung": "4/4-2-3-seb-verordnung",
+"4-3-1-1": "4/4-3-1-1",
+"4-3-1-2": "4/4-3-1-2",
+"4-3-1-musikschulreglement": "4/4-3-1-musikschulreglement",
+"4-7-1": "4/4-7-1",
+"4-8-1": "4/4-8-1",
+"4-8-1-1": "4/4-8-1-1",
+"5-5-1-feuerwehrreglement": "5/5-5-1-feuerwehrreglement",
+"6-4-1": "6/6-4-1",
+"6-4-2": "6/6-4-2",
+"6-6-1": "6/6-6-1",
+"6-6-1-1": "6/6-6-1-1",
+"6-6-1-2": "6/6-6-1-2",
+"6-6-2": "6/6-6-2",
+"7-1-1": "7/7-1-1",
+"7-1-2": "7/7-1-2",
+"7-4-3-1": "7/7-4-3-1",
+"7-6-1": "7/7-6-1",
+"7-6-2": "7/7-6-2",
+"7-7-1": "7/7-7-1",
+"8-2-1": "8/8-2-1",
+"8-2-1-1": "8/8-2-1-1",
+"8-3-1-hundereglement": "8/8-3-1-hundereglement",
+"9-4-1": "9/9-4-1",
+"9-5-1": "9/9-5-1"
+},
+"place": [
+[
+"([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"ls-([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"([a-z]+)-[0-9a-z-]+",
+"\\1/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
