@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-1-1",
-   "path": "1-1-1",
+   "path": "1/1-1-1",
    "id": "CRS, Beschluss vom 2022-11-27",
    "eli": null,
    "title": "Gemeindeordnung",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "1-2-1",
-   "path": "1-2-1",
+   "path": "1/1-2-1",
    "id": "CRS, Beschluss vom 2011-12-21",
    "eli": null,
    "title": "Verordnung für die Archivbenutzung",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "1-6-1-delegationsverordnung",
-   "path": "1-6-1-delegationsverordnung",
+   "path": "1/1-6-1-delegationsverordnung",
    "id": "CRS, Beschluss vom 2023-05-04",
    "eli": null,
    "title": "Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderats",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "1-6-1-1-subdelegationsverordnung",
-   "path": "1-6-1-1-subdelegationsverordnung",
+   "path": "1/1-6-1-1-subdelegationsverordnung",
    "id": "CRS, Beschluss vom 2023-05-09",
    "eli": null,
    "title": "Verordnung über die Subdelegation von Entscheidungsbefugnissen der einzelnen Mitglieder des Gemeinderats (Abteilungsvorstand) an die ihnen unterstellte Abteilung",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "1-6-2-entschadigungsreglement",
-   "path": "1-6-2-entschadigungsreglement",
+   "path": "1/1-6-2-entschadigungsreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Entschädigung von Behördenmitgliedern",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "1-6-2-1",
-   "path": "1-6-2-1",
+   "path": "1/1-6-2-1",
    "id": "CRS, Beschluss vom 2023-10-24",
    "eli": null,
    "title": "Verordnung zum Entschädigungsreglement",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "1-7-1-personalreglement",
-   "path": "1-7-1-personalreglement",
+   "path": "1/1-7-1-personalreglement",
    "id": "CRS, Beschluss vom 2023-11-26",
    "eli": null,
    "title": "Reglement über das Arbeitsverhältnis des Gemeindepersonals",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "1-7-1-1-personalverordnung",
-   "path": "1-7-1-1-personalverordnung",
+   "path": "1/1-7-1-1-personalverordnung",
    "id": "CRS, Beschluss vom 2023-12-12",
    "eli": null,
    "title": "Verordnung zum Reglement über das Arbeitsverhältnis des Gemeindepersonals",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "2-1-1",
-   "path": "2-1-1",
+   "path": "2/2-1-1",
    "id": "CRS, Beschluss vom 2019-01-22",
    "eli": null,
    "title": "Verordnung über die Gebühren im Beurkundungswesen",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "4-1-1",
-   "path": "4-1-1",
+   "path": "4/4-1-1",
    "id": "CRS, Beschluss vom 2015-09-16",
    "eli": null,
    "title": "Reglement über die familienergänzende Kinderbetreuung",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "4-1-2",
-   "path": "4-1-2",
+   "path": "4/4-1-2",
    "id": "CRS, Beschluss vom 2021-09-15",
    "eli": null,
    "title": "Reglement über die Betreuungsgutscheine für Kitas",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "4-1-2-1",
-   "path": "4-1-2-1",
+   "path": "4/4-1-2-1",
    "id": "CRS, Beschluss vom 2021-03-16",
    "eli": null,
    "title": "Verordnung zum Reglement über die Betreuungsgutscheine für Kitas",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "4-2-1-sdao",
-   "path": "4-2-1-sdao",
+   "path": "4/4-2-1-sdao",
    "id": "CRS, Beschluss vom 2019-05-21",
    "eli": null,
    "title": "Schul-, Disziplinar- und Absenzenordnung der Schulen Baar",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "4-2-2",
-   "path": "4-2-2",
+   "path": "4/4-2-2",
    "id": "CRS, Beschluss vom 2021-12-09",
    "eli": null,
    "title": "Reglement über den Schulzahnarzt-Dienst",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "4-2-2-1",
-   "path": "4-2-2-1",
+   "path": "4/4-2-2-1",
    "id": "CRS, Beschluss vom 2021-10-19",
    "eli": null,
    "title": "Verordnung zum Reglement über den Schulzahnarzt-Dienst",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "4-2-3-seb-verordnung",
-   "path": "4-2-3-seb-verordnung",
+   "path": "4/4-2-3-seb-verordnung",
    "id": "CRS 2026-10",
    "eli": null,
    "title": "Verordnung zur schulergänzenden Betreuung der Schulen Baar",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "4-3-1-musikschulreglement",
-   "path": "4-3-1-musikschulreglement",
+   "path": "4/4-3-1-musikschulreglement",
    "id": "CRS, Beschluss vom 2012-06-25",
    "eli": null,
    "title": "Reglement über die Musikschule",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "4-3-1-1",
-   "path": "4-3-1-1",
+   "path": "4/4-3-1-1",
    "id": "CRS, Beschluss vom 2012-07-04",
    "eli": null,
    "title": "Verordnung zum Musikschulreglement",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "4-3-1-2",
-   "path": "4-3-1-2",
+   "path": "4/4-3-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Schulgeld und die Instrumentenmiete",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "4-7-1",
-   "path": "4-7-1",
+   "path": "4/4-7-1",
    "id": "CRS, Beschluss vom 2007-03-07",
    "eli": null,
    "title": "Verordnung über die Vereinsförderung im Kulturbereich",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "4-8-1",
-   "path": "4-8-1",
+   "path": "4/4-8-1",
    "id": "CRS, Beschluss vom 2006-12-12",
    "eli": null,
    "title": "Reglement über die Vereinsförderung",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "4-8-1-1",
-   "path": "4-8-1-1",
+   "path": "4/4-8-1-1",
    "id": "CRS -⁠",
    "eli": null,
    "title": "Verordnung für die Jugendförderung in Sportvereinen",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "5-5-1-feuerwehrreglement",
-   "path": "5-5-1-feuerwehrreglement",
+   "path": "5/5-5-1-feuerwehrreglement",
    "id": "CRS, Beschluss vom 2020-12-09",
    "eli": null,
    "title": "Reglement der Feuerwehr",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "6-4-1",
-   "path": "6-4-1",
+   "path": "6/6-4-1",
    "id": "CRS, Beschluss vom 2021-01-01",
    "eli": null,
    "title": "Gebühren Gemeindebüro (Kant. Verwaltungsgebührentarif)",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "6-4-2",
-   "path": "6-4-2",
+   "path": "6/6-4-2",
    "id": "CRS 2026-03",
    "eli": null,
    "title": "Verordnung über die Gebühren für das Mietmaterial des Werkdiensts",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "6-6-1",
-   "path": "6-6-1",
+   "path": "6/6-6-1",
    "id": "CRS -⁠",
    "eli": null,
    "title": "Verordnung zur Nutzung öffentlicher Räume und Plätze",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "6-6-1-1",
-   "path": "6-6-1-1",
+   "path": "6/6-6-1-1",
    "id": "CRS, Beschluss vom 2026-01-27",
    "eli": null,
    "title": "Verordnung über die Spielplätze",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "6-6-1-2",
-   "path": "6-6-1-2",
+   "path": "6/6-6-1-2",
    "id": "CRS 2026-14",
    "eli": null,
    "title": "Verordnung über die Benutzung von öffentlichen Anlagen und Plätzen der Einwohnergemeinde Baar",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "6-6-2",
-   "path": "6-6-2",
+   "path": "6/6-6-2",
    "id": "CRS, Beschluss vom 2025-12-19",
    "eli": null,
    "title": "Verordnung über die Gebühren bei der Miete von Liegenschaften der Gemeinde",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "7-1-1",
-   "path": "7-1-1",
+   "path": "7/7-1-1",
    "id": null,
    "eli": null,
    "title": "Bauordnung",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "7-1-2",
-   "path": "7-1-2",
+   "path": "7/7-1-2",
    "id": "CRS, Beschluss vom 2021-12-09",
    "eli": null,
    "title": "Gebührenordnung im Bauwesen",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "7-4-3-1",
-   "path": "7-4-3-1",
+   "path": "7/7-4-3-1",
    "id": "CRS, Beschluss vom 2002-12-11",
    "eli": null,
    "title": "Abwasserreglement",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "7-6-1",
-   "path": "7-6-1",
+   "path": "7/7-6-1",
    "id": null,
    "eli": null,
    "title": "Strassenreglement",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "7-6-2",
-   "path": "7-6-2",
+   "path": "7/7-6-2",
    "id": "CRS, Beschluss vom 2021-12-09",
    "eli": null,
    "title": "Reklamereglement",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "7-7-1",
-   "path": "7-7-1",
+   "path": "7/7-7-1",
    "id": "CRS 2025-01",
    "eli": null,
    "title": "Verordnung über den gesteigerten Gemeingebrauch von Parkanlagen und Plätzen",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "8-2-1",
-   "path": "8-2-1",
+   "path": "8/8-2-1",
    "id": "CRS, Beschluss vom 2000-09-11",
    "eli": null,
    "title": "Bestattungs- und Friedhofreglement",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "8-2-1-1",
-   "path": "8-2-1-1",
+   "path": "8/8-2-1-1",
    "id": "CRS, Beschluss vom 2023-07-04",
    "eli": null,
    "title": "Verordnung zum Bestattungs- und Friedhofsreglement",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "8-3-1-hundereglement",
-   "path": "8-3-1-hundereglement",
+   "path": "8/8-3-1-hundereglement",
    "id": "CRS, Beschluss vom 1980-06-19",
    "eli": null,
    "title": "Reglement über das Halten von Hunden und die Erhebung der Hundesteuer",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "9-4-1",
-   "path": "9-4-1",
+   "path": "9/9-4-1",
    "id": "CRS, Beschluss vom 2014-12-17",
    "eli": null,
    "title": "Verordnung über die Beherbergungsabgabe",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "9-5-1",
-   "path": "9-5-1",
+   "path": "9/9-5-1",
    "id": "CRS, Beschluss vom 1996-07-24",
    "eli": null,
    "title": "Verordnung über die Freinächte und den Musikbetrieb",

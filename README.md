@@ -14,46 +14,46 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 27 November 2022 |
-| `1-2-1/` | Verordnung für die Archivbenutzung (SRS 1.2-1) | 1 | as enacted, 1 January 2012 |
-| `1-6-1-delegationsverordnung/` | Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates (SRS 1.6-1) | 2 | as enacted, then each consolidated version: 1 May 2023 to 15 June 2026 |
-| `1-6-1-1-subdelegationsverordnung/` | Verordnung über die Subdelegation von Entscheidungsbefugnissen der einzelnen Mitglieder des Gemeinderats (Abteilungsvorstand) an die ihnen unterstellte Abteilung (SRS 1.6-1.1) | 2 | as enacted, then each consolidated version: 1 May 2023 to 15 June 2026 |
-| `1-6-2-entschadigungsreglement/` | Reglement über die Entschädigung von Behördenmitgliedern (SRS 1.6-2) | 1 | one version (the oldest available), 1 January 2023 |
-| `1-6-2-1/` | Verordnung zum Entschädigungsreglement (SRS 1.6-2.1) | 1 | as enacted, 1 January 2023 |
-| `1-7-1-personalreglement/` | Reglement über das Arbeitsverhältnis des Gemeindepersonals (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
-| `1-7-1-1-personalverordnung/` | Verordnung zum Reglement über das Arbeitsverhältnis des Gemeindepersonals (SRS 1.7-1.1) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 July 2026 |
-| `2-1-1/` | Verordnung über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 1 | as enacted, 1 January 2019 |
-| `4-1-1/` | Reglement über die familienergänzende Kinderbetreuung (SRS 4.1-1) | 1 | as enacted, 1 January 2016 |
-| `4-1-2/` | Reglement über die Betreuungsgutscheine für Kitas (SRS 4.1-2) | 2 | as enacted, then each consolidated version: 1 January 2022 to 1 August 2026 |
-| `4-1-2-1/` | Verordnung zum Reglement über die Betreuungsgutscheine für Kitas (SRS 4.1-2.1) | 2 | as enacted, then each consolidated version: 1 January 2022 to 1 August 2026 |
-| `4-2-1-sdao/` | Schul-, Disziplinar- und Absenzenordnung der Schulen Baar (SRS 4.2-1) | 2 | as enacted, then each consolidated version: 1 January 2020 to 1 August 2026 |
-| `4-2-2/` | Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2022 |
-| `4-2-2-1/` | Verordnung zum Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2022 |
-| `4-2-3-seb-verordnung/` | Verordnung zur schulergänzenden Betreuung der Schulen Baar (SRS 4.2-3) | 1 | as enacted, 1 August 2026 |
-| `4-3-1-musikschulreglement/` | Reglement über die Musikschule (SRS 4.3-1) | 1 | as enacted, 1 August 2012 |
-| `4-3-1-1/` | Verordnung zum Musikschulreglement (SRS 4.3-1.1) | 1 | as enacted, 1 August 2012 |
-| `4-3-1-2/` | Verordnung über das Schulgeld und die Instrumentenmiete (SRS 4.3-1.2) | 2 | oldest version available, then each consolidated version: 1 February 2022 to 1 August 2026 |
-| `4-7-1/` | Verordnung über die Vereinsförderung im Kulturbereich (SRS 4.7-1) | 1 | as enacted, 1 January 2007 |
-| `4-8-1/` | Reglement über die Vereinsförderung (SRS 4.8-1) | 1 | as enacted, 1 January 2007 |
-| `4-8-1-1/` | Verordnung für die Jugendförderung in Sportvereinen (SRS 4.8-1.1) | 1 | as enacted, 1 January 2025 |
-| `5-5-1-feuerwehrreglement/` | Reglement der Feuerwehr (SRS 5.5-1) | 1 | as enacted, 1 January 2021 |
-| `6-4-1/` | Gebühren Gemeindebüro (Kant. Verwaltungsgebührentarif) (SRS 6.4-1) | 1 | as enacted, 1 January 2021 |
-| `6-4-2/` | Verordnung über die Gebühren für das Mietmaterial des Werkdiensts (SRS 6.4-2) | 1 | as enacted, 1 April 2026 |
-| `6-6-1/` | Verordnung zur Nutzung öffentlicher Räume und Plätze (SRS 6.6-1) | 1 | as enacted, 1 January 2025 |
-| `6-6-1-1/` | Verordnung über die Spielplätze (SRS 6.6-1.1) | 1 | as enacted, 1 February 2026 |
-| `6-6-1-2/` | Verordnung über die Benutzung von öffentlichen Anlagen und Plätzen der Einwohnergemeinde Baar (SRS 6.6-1.2) | 1 | as enacted, 1 October 2026 |
-| `6-6-2/` | Verordnung über die Gebühren bei der Miete von Liegenschaften der Gemeinde (SRS 6.6-2) | 1 | as enacted, 19 December 2025 |
-| `7-1-1/` | Bauordnung (SRS 7.1-1) | 1 | one version (the oldest available), 27 March 2025 |
-| `7-1-2/` | Gebührenordnung im Bauwesen (SRS 7.1-2) | 1 | as enacted, 9 December 2021 |
-| `7-4-3-1/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2003 |
-| `7-6-1/` | Strassenreglement (SRS 7.6-1) | 1 | one version (the oldest available), 28 February 2008 |
-| `7-6-2/` | Reklamereglement (SRS 7.6-2) | 1 | as enacted, 1 January 2022 |
-| `7-7-1/` | Verordnung über den gesteigerten Gemeingebrauch von Parkanlagen und Plätzen (SRS 7.7-1) | 1 | as enacted, 1 December 2025 |
-| `8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 19 October 2000 |
-| `8-2-1-1/` | Verordnung zum Bestattungs- und Friedhofsreglement (SRS 8.2-1.1) | 2 | as enacted, then each consolidated version: 1 August 2023 to 8 July 2026 |
-| `8-3-1-hundereglement/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 12 August 1980 |
-| `9-4-1/` | Verordnung über die Beherbergungsabgabe (SRS 9.4-1) | 2 | as enacted, then each consolidated version: 1 January 2015 to 1 January 2027 |
-| `9-5-1/` | Verordnung über die Freinächte und den Musikbetrieb (SRS 9.5-1) | 2 | as enacted, then each consolidated version: 24 July 1996 to 1 September 2026 |
+| `1/1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 27 November 2022 |
+| `1/1-2-1/` | Verordnung für die Archivbenutzung (SRS 1.2-1) | 1 | as enacted, 1 January 2012 |
+| `1/1-6-1-delegationsverordnung/` | Verordnung über die Delegation von Entscheidungsbefugnissen an einzelne Mitglieder des Gemeinderates (SRS 1.6-1) | 2 | as enacted, then each consolidated version: 1 May 2023 to 15 June 2026 |
+| `1/1-6-1-1-subdelegationsverordnung/` | Verordnung über die Subdelegation von Entscheidungsbefugnissen der einzelnen Mitglieder des Gemeinderats (Abteilungsvorstand) an die ihnen unterstellte Abteilung (SRS 1.6-1.1) | 2 | as enacted, then each consolidated version: 1 May 2023 to 15 June 2026 |
+| `1/1-6-2-entschadigungsreglement/` | Reglement über die Entschädigung von Behördenmitgliedern (SRS 1.6-2) | 1 | one version (the oldest available), 1 January 2023 |
+| `1/1-6-2-1/` | Verordnung zum Entschädigungsreglement (SRS 1.6-2.1) | 1 | as enacted, 1 January 2023 |
+| `1/1-7-1-personalreglement/` | Reglement über das Arbeitsverhältnis des Gemeindepersonals (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
+| `1/1-7-1-1-personalverordnung/` | Verordnung zum Reglement über das Arbeitsverhältnis des Gemeindepersonals (SRS 1.7-1.1) | 2 | as enacted, then each consolidated version: 1 January 2024 to 1 July 2026 |
+| `2/2-1-1/` | Verordnung über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 1 | as enacted, 1 January 2019 |
+| `4/4-1-1/` | Reglement über die familienergänzende Kinderbetreuung (SRS 4.1-1) | 1 | as enacted, 1 January 2016 |
+| `4/4-1-2/` | Reglement über die Betreuungsgutscheine für Kitas (SRS 4.1-2) | 2 | as enacted, then each consolidated version: 1 January 2022 to 1 August 2026 |
+| `4/4-1-2-1/` | Verordnung zum Reglement über die Betreuungsgutscheine für Kitas (SRS 4.1-2.1) | 2 | as enacted, then each consolidated version: 1 January 2022 to 1 August 2026 |
+| `4/4-2-1-sdao/` | Schul-, Disziplinar- und Absenzenordnung der Schulen Baar (SRS 4.2-1) | 2 | as enacted, then each consolidated version: 1 January 2020 to 1 August 2026 |
+| `4/4-2-2/` | Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2022 |
+| `4/4-2-2-1/` | Verordnung zum Reglement über den Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2022 |
+| `4/4-2-3-seb-verordnung/` | Verordnung zur schulergänzenden Betreuung der Schulen Baar (SRS 4.2-3) | 1 | as enacted, 1 August 2026 |
+| `4/4-3-1-musikschulreglement/` | Reglement über die Musikschule (SRS 4.3-1) | 1 | as enacted, 1 August 2012 |
+| `4/4-3-1-1/` | Verordnung zum Musikschulreglement (SRS 4.3-1.1) | 1 | as enacted, 1 August 2012 |
+| `4/4-3-1-2/` | Verordnung über das Schulgeld und die Instrumentenmiete (SRS 4.3-1.2) | 2 | oldest version available, then each consolidated version: 1 February 2022 to 1 August 2026 |
+| `4/4-7-1/` | Verordnung über die Vereinsförderung im Kulturbereich (SRS 4.7-1) | 1 | as enacted, 1 January 2007 |
+| `4/4-8-1/` | Reglement über die Vereinsförderung (SRS 4.8-1) | 1 | as enacted, 1 January 2007 |
+| `4/4-8-1-1/` | Verordnung für die Jugendförderung in Sportvereinen (SRS 4.8-1.1) | 1 | as enacted, 1 January 2025 |
+| `5/5-5-1-feuerwehrreglement/` | Reglement der Feuerwehr (SRS 5.5-1) | 1 | as enacted, 1 January 2021 |
+| `6/6-4-1/` | Gebühren Gemeindebüro (Kant. Verwaltungsgebührentarif) (SRS 6.4-1) | 1 | as enacted, 1 January 2021 |
+| `6/6-4-2/` | Verordnung über die Gebühren für das Mietmaterial des Werkdiensts (SRS 6.4-2) | 1 | as enacted, 1 April 2026 |
+| `6/6-6-1/` | Verordnung zur Nutzung öffentlicher Räume und Plätze (SRS 6.6-1) | 1 | as enacted, 1 January 2025 |
+| `6/6-6-1-1/` | Verordnung über die Spielplätze (SRS 6.6-1.1) | 1 | as enacted, 1 February 2026 |
+| `6/6-6-1-2/` | Verordnung über die Benutzung von öffentlichen Anlagen und Plätzen der Einwohnergemeinde Baar (SRS 6.6-1.2) | 1 | as enacted, 1 October 2026 |
+| `6/6-6-2/` | Verordnung über die Gebühren bei der Miete von Liegenschaften der Gemeinde (SRS 6.6-2) | 1 | as enacted, 19 December 2025 |
+| `7/7-1-1/` | Bauordnung (SRS 7.1-1) | 1 | one version (the oldest available), 27 March 2025 |
+| `7/7-1-2/` | Gebührenordnung im Bauwesen (SRS 7.1-2) | 1 | as enacted, 9 December 2021 |
+| `7/7-4-3-1/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2003 |
+| `7/7-6-1/` | Strassenreglement (SRS 7.6-1) | 1 | one version (the oldest available), 28 February 2008 |
+| `7/7-6-2/` | Reklamereglement (SRS 7.6-2) | 1 | as enacted, 1 January 2022 |
+| `7/7-7-1/` | Verordnung über den gesteigerten Gemeingebrauch von Parkanlagen und Plätzen (SRS 7.7-1) | 1 | as enacted, 1 December 2025 |
+| `8/8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 19 October 2000 |
+| `8/8-2-1-1/` | Verordnung zum Bestattungs- und Friedhofsreglement (SRS 8.2-1.1) | 2 | as enacted, then each consolidated version: 1 August 2023 to 8 July 2026 |
+| `8/8-3-1-hundereglement/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 12 August 1980 |
+| `9/9-4-1/` | Verordnung über die Beherbergungsabgabe (SRS 9.4-1) | 2 | as enacted, then each consolidated version: 1 January 2015 to 1 January 2027 |
+| `9/9-5-1/` | Verordnung über die Freinächte und den Musikbetrieb (SRS 9.5-1) | 2 | as enacted, then each consolidated version: 24 July 1996 to 1 September 2026 |
 
 ## Source
 
